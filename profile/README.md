@@ -18,9 +18,9 @@
 | VB.NET     | [EpicAuth-VB-Example](https://github.com/EpicAuth/EpicAuth-VB-Example) |
 | PHP        | [EpicAuth-PHP-Example](https://github.com/EpicAuth/EpicAuth-PHP-Example) |
 | Rust       | [EpicAuth-Rust-Example](https://github.com/EpicAuth/EpicAuth-Rust-Example) |
-| Go         | [EpicAuth-Go-Example](https://github.com/EpicAuth/EpicAuth-Go-Example-1) |
+| Go         | [EpicAuth-Go-Example](https://github.com/EpicAuth/EpicAuth-Go-SDK) |
 | Lua        | [EpicAuth-Lua-Examples](https://github.com/EpicAuth/EpicAuth-Lua-Examples) |
-| Ruby       | [EpicAuth-Ruby-Example](https://github.com/EpicAuth/EpicAuth-Ruby-Example) |
+| Ruby       | [EpicAuth-Ruby-Example](https://github.com/EpicAuth/EpicAuth-Ruby-SDK) |
 | Perl       | [EpicAuth-Perl-Example](https://github.com/EpicAuth/EpicAuth-Perl-Example) |
 
 
