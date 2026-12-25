@@ -17,10 +17,10 @@
 | Java       | [EpicAuth-JAVA-API](https://github.com/EpicAuth/EpicAuth-JAVA-api) |
 | VB.NET     | [EpicAuth-VB-Example](https://github.com/EpicAuth/EpicAuth-VB-Example) |
 | PHP        | [EpicAuth-PHP-Example](https://github.com/EpicAuth/EpicAuth-PHP-Example) |
-| Rust       | [EpicAuth-Rust-Example](https://github.com/EpicAuth/EpicAuth-Rust-Example) |
-| Go         | [EpicAuth-Go-Example](https://github.com/EpicAuth/EpicAuth-Go-SDK) |
-| Lua        | [EpicAuth-Lua-Examples](https://github.com/EpicAuth/EpicAuth-Lua-Examples) |
-| Ruby       | [EpicAuth-Ruby-Example](https://github.com/EpicAuth/EpicAuth-Ruby-SDK) |
+| Rust       | [EpicAuth-Rust-SDK](https://github.com/EpicAuth/EpicAuth-Rust-SDK) |
+| Go         | [EpicAuth-Go-SDK](https://github.com/EpicAuth/EpicAuth-Go-SDK) |
+| Lua        | [EpicAuth-Lua-SDK](https://github.com/EpicAuth/EpicAuth-Lua-SDK) |
+| Ruby       | [EpicAuth-Ruby-SDK](https://github.com/EpicAuth/EpicAuth-Ruby-SDK) |
 | Perl       | [EpicAuth-Perl-Example](https://github.com/EpicAuth/EpicAuth-Perl-Example) |
 
 
