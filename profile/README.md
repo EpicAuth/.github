@@ -16,7 +16,7 @@
 | Python     | [EpicAuth-Python-Example](https://github.com/EpicAuth/EpicAuth-Python-Example) |
 | Java       | [EpicAuth-JAVA-API](https://github.com/EpicAuth/EpicAuth-JAVA-api) |
 | VB.NET     | [EpicAuth-VB-Example](https://github.com/EpicAuth/EpicAuth-VB-Example) |
-| PHP        | [EpicAuth-PHP-Example](https://github.com/EpicAuth/EpicAuth-PHP-Example) |
+| PHP        | [EpicAuth-PHP-Example](https://github.com/EpicAuth/EpicAuth-PHP-SDK) |
 | Rust       | [EpicAuth-Rust-SDK](https://github.com/EpicAuth/EpicAuth-Rust-SDK) |
 | Go         | [EpicAuth-Go-SDK](https://github.com/EpicAuth/EpicAuth-Go-SDK) |
 | Lua        | [EpicAuth-Lua-SDK](https://github.com/EpicAuth/EpicAuth-Lua-SDK) |
