@@ -8,7 +8,12 @@
 
 ---
 
+<table>
+<tr>
+<td valign="top">
+
 ### 🔑 Client SDKs
+
 | Language   | Example Repo |
 |------------|--------------|
 | C#         | [EpicAuth-CSHARP-Example](https://github.com/EpicAuth/EpicAuth-Core-CSHARP-Example) |
@@ -22,6 +27,20 @@
 | Lua        | [EpicAuth-Lua-SDK](https://github.com/EpicAuth/EpicAuth-Lua-SDK) |
 | Ruby       | [EpicAuth-Ruby-SDK](https://github.com/EpicAuth/EpicAuth-Ruby-SDK) |
 | Perl       | [EpicAuth-Perl-Example](https://github.com/EpicAuth/EpicAuth-Perl-Example) |
+
+</td>
+<td valign="top">
+
+### 🤖 Bots
+
+| Platform | Repository |
+|----------|------------|
+| Discord  | [EpicAuth-Core-Discord-Bot](https://github.com/EpicAuth/EpicAuth-Core-Discord-Bot) |
+| Telegram | [EpicAuth-Core-Telegram-Bot](https://github.com/EpicAuth/EpicAuth-Core-Telegram-Bot) |
+
+</td>
+</tr>
+</table>
 
 
 ---
