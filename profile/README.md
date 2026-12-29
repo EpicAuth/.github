@@ -48,6 +48,7 @@
 | **Lua** | [EpicAuth-Lua-SDK](https://github.com/EpicAuth/EpicAuth-Lua-SDK) |
 | **Ruby** | [EpicAuth-Ruby-SDK](https://github.com/EpicAuth/EpicAuth-Ruby-SDK) |
 | **Perl** | [EpicAuth-Perl-Example](https://github.com/EpicAuth/EpicAuth-Perl-Example) |
+| **React** | [EpicAuth-React-Example](https://github.com/EpicAuth/EpicAuth-React-Example) |
 
 </td>
 <td valign="top">
