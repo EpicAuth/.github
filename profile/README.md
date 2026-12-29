@@ -41,6 +41,7 @@
 | **C++** | [EpicAuth-Core-CPP-Example](https://github.com/EpicAuth/EpicAuth-Core-CPP-Example) |
 | **Python** | [EpicAuth-Python-Example](https://github.com/EpicAuth/EpicAuth-Python-Example) |
 | **Java** | [EpicAuth-JAVA-API](https://github.com/EpicAuth/EpicAuth-JAVA-api) |
+| **Js & Ts** | [EpicAuth-Ts-Sdk](https://github.com/EpicAuth/EpicAuth-Ts-Sdk) |
 | **VB.NET** | [EpicAuth-VB-Example](https://github.com/EpicAuth/EpicAuth-VB-Example) |
 | **PHP** | [EpicAuth-PHP-Example](https://github.com/EpicAuth/EpicAuth-PHP-SDK) |
 | **Rust** | [EpicAuth-Rust-SDK](https://github.com/EpicAuth/EpicAuth-Rust-SDK) |
